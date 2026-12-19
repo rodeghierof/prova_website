@@ -1,118 +1,183 @@
 {
   "brand": {
     "name": "FP Corse",
-    "tagline": "Official GT & Challenge Racing Team",
-    "description": "Eccellenza nel motorsport GT e monomarca. Passione implacabile, ingegneria di precisione e determinazione assoluta sui circuiti piu prestigiosi d'Europa.",
+    "tagline": "Stagione 2026 · GT & Challenge",
+    "description": "Ingegneria da competizione, telemetria avanzata e determinazione assoluta. Competiamo ai massimi livelli nei campionati Gran Turismo e Challenge sui circuiti più iconici d'Europa.",
     "founded": 2018,
-    "hq": "Modena, Italia",
+    "hq": "Modena, Emilia-Romagna",
     "colors": {
-      "racingBlack": "#0a0a0a",
-      "racingDark": "#121212",
-      "racingCard": "#18181b",
-      "neonOrange": "#ff5500",
-      "accentOrange": "#ff7722",
-      "titanium": "#b8b8b8",
-      "carbon": "#1a1a1a"
+      "void": "#050506",
+      "asphalt": "#0c0c0f",
+      "surface": "#111115",
+      "ignition": "#ff5a00",
+      "ignitionHot": "#ff7224"
     }
+  },
+  "metrics": [
+    { "value": 8, "suffix": "+", "label": "Stagioni Ufficiali" },
+    { "value": 18, "suffix": "+", "label": "Podi Europei" },
+    { "value": 4, "suffix": "", "label": "Vetture Competizione" },
+    { "value": 325, "suffix": " km/h", "label": "Velocità di Punta" }
+  ],
+  "nextRace": {
+    "round": "ROUND 03",
+    "name": "Autodromo Nazionale Monza",
+    "event": "300 KM GT Endurance Cup",
+    "dateIso": "2027-04-18T13:00:00+02:00",
+    "location": "Monza, Italia"
   },
   "team": [
     {
-      "name": "Luca Ferrari",
+      "name": "Matteo Rinaldi",
       "role": "Team Principal",
-      "bio": "Ex-pilota GT con oltre 15 stagioni nei campionati FIA. Guida la strategia e lo sviluppo tecnico del team.",
-      "image": "https://images.unsplash.com/photo-1507003211169-0a1272a8e396?q=80&w=600&auto=format&fit=crop",
-      "number": "#01"
+      "bio": "Oltre 15 anni nei campionati FIA GT. Dirige strategia sportiva, programmi clienti e sviluppo tecnico del reparto corse.",
+      "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=700&auto=format&fit=crop",
+      "number": "01",
+      "badge": "Direction"
     },
     {
-      "name": "Marco Rossi",
-      "role": "Lead Engineer",
-      "bio": "Ingegnere aerodinamico specializzato in vetture da competizione. Responsabile della messa a punto meccanica.",
-      "image": "https://images.unsplash.com/photo-1560250093-0b9395ffb52d?q=80&w=600&auto=format&fit=crop",
-      "number": "#02"
+      "name": "Davide Marchetti",
+      "role": "Chief Race Engineer",
+      "bio": "Specialista di dinamica del veicolo e setup aerodinamico per vetture GT3 ed endurance sui tracciati veloci.",
+      "image": "https://images.unsplash.com/photo-1552058544-f2b08422138a?q=80&w=700&auto=format&fit=crop",
+      "number": "07",
+      "badge": "Engineering"
     },
     {
-      "name": "Giulia Bianchi",
-      "role": "Pilota GT3",
-      "bio": "Campionessa del Ferrari Challenge. Veloce, precisa e costante sul filo dei millesimi.",
-      "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=600&auto=format&fit=crop",
-      "number": "#03"
+      "name": "Chiara Bellini",
+      "role": "Pilota Ufficiale GT3",
+      "bio": "Costante sul passo gara e aggressiva in staccata. Protagonista nel Challenge Europa e nelle tappe italiane endurance.",
+      "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=700&auto=format&fit=crop",
+      "number": "24",
+      "badge": "Pro Driver"
     },
     {
-      "name": "Alessio Conti",
-      "role": "Stratega di Gara",
-      "bio": "Esperto di telemetria e strategie box. Gestisce decisioni in tempo reale durante ogni evento.",
-      "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=600&auto=format&fit=crop",
-      "number": "#04"
+      "name": "Elena Santoro",
+      "role": "Performance & Telemetria",
+      "bio": "Analizza dati CAN-bus in tempo reale, degrado gomme e finestre pit-stop per massimizzare ogni singolo stint.",
+      "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=700&auto=format&fit=crop",
+      "number": "88",
+      "badge": "Pit Wall"
     }
   ],
   "cars": [
     {
-      "name": "Ferrari 296 GT3",
-      "class": "GT3",
-      "power": "600 CV",
-      "weight": "1260 kg",
-      "speed": "315 km/h",
-      "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=1200&auto=format&fit=crop",
-      "badge": "Nuova stagione",
-      "stats": [
-        { "label": "Potenza", "value": "600 CV" },
-        { "label": "Peso", "value": "1260 kg" },
-        { "label": "Velocita", "value": "315 km/h" },
-        { "label": "0-100", "value": "2.9s" }
-      ]
+      "id": "ferrari-f8-evo",
+      "name": "Ferrari F8 GT Evo",
+      "category": ["gt3", "challenge"],
+      "categoryLabel": "GT3 / Challenge",
+      "badge": "Ammiraglia",
+      "image": "https://images.unsplash.com/photo-1592198084033-aade902d1aae?q=80&w=1200&auto=format&fit=crop",
+      "engine": "V8 3.9L Biturbo",
+      "gearbox": "Sequenziale 6 marce",
+      "power": "620 CV",
+      "weight": "1.250 kg",
+      "speed": "320 km/h",
+      "accel": "2,9 s",
+      "summary": "Assetto sviluppato per il massimo carico aerodinamico nelle curve veloci di Mugello e Spa-Francorchamps.",
+      "ratings": {
+        "Accelerazione": 94,
+        "Aerodinamica": 92,
+        "Frenata": 95,
+        "Velocità Max": 93
+      }
     },
     {
-      "name": "Lamborghini Huracan GT3 EVO2",
-      "class": "GT3",
-      "power": "640 CV",
-      "weight": "1240 kg",
-      "speed": "325 km/h",
-      "image": "https://images.unsplash.com/photo-1606570276798-94e9d4282ca2?q=80&w=1200&auto=format&fit=crop",
-      "badge": "Campione in carica",
-      "stats": [
-        { "label": "Potenza", "value": "640 CV" },
-        { "label": "Peso", "value": "1240 kg" },
-        { "label": "Velocita", "value": "325 km/h" },
-        { "label": "0-100", "value": "2.8s" }
-      ]
-    },
-    {
+      "id": "porsche-911-gt3-r",
       "name": "Porsche 911 GT3 R",
-      "class": "GT3",
-      "power": "580 CV",
-      "weight": "1220 kg",
-      "speed": "310 km/h",
-      "image": "https://images.unsplash.com/photo-1612761769225-b01e874b9d9a?q=80&w=1200&auto=format&fit=crop",
-      "badge": "Endurance",
-      "stats": [
-        { "label": "Potenza", "value": "580 CV" },
-        { "label": "Peso", "value": "1220 kg" },
-        { "label": "Velocita", "value": "310 km/h" },
-        { "label": "0-100", "value": "3.0s" }
-      ]
+      "category": ["gt3", "endurance"],
+      "categoryLabel": "GT3 / Endurance",
+      "badge": "Endurance Spec",
+      "image": "https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?q=80&w=1200&auto=format&fit=crop",
+      "engine": "Flat-6 4.2L Aspirato",
+      "gearbox": "Sequenziale 6 marce",
+      "power": "565 CV",
+      "weight": "1.235 kg",
+      "speed": "308 km/h",
+      "accel": "3,0 s",
+      "summary": "Precisione chirurgica in percorrenza e affidabilità assoluta sulle lunghe distanze da 6 e 24 ore.",
+      "ratings": {
+        "Accelerazione": 89,
+        "Aerodinamica": 96,
+        "Frenata": 94,
+        "Velocità Max": 88
+      }
+    },
+    {
+      "id": "lamborghini-huracan-gt3",
+      "name": "Lamborghini Huracán GT3",
+      "category": ["gt3", "endurance"],
+      "categoryLabel": "GT3 / Endurance",
+      "badge": "Campione GT",
+      "image": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=1200&auto=format&fit=crop",
+      "engine": "V10 5.2L Aspirato",
+      "gearbox": "Xtrac 6 marce",
+      "power": "600 CV",
+      "weight": "1.240 kg",
+      "speed": "315 km/h",
+      "accel": "2,9 s",
+      "summary": "Trazione meccanica aggressiva e risposta immediata dell'aspirato V10, ideale per sorpassi e ripartenze.",
+      "ratings": {
+        "Accelerazione": 92,
+        "Aerodinamica": 90,
+        "Frenata": 91,
+        "Velocità Max": 91
+      }
+    },
+    {
+      "id": "ferrari-laferrari-corsa",
+      "name": "Ferrari LaFerrari Corsa",
+      "category": ["challenge"],
+      "categoryLabel": "Challenge / Track",
+      "badge": "Special Lab",
+      "image": "https://images.unsplash.com/photo-1583121274602-3e2820c69888?q=80&w=1200&auto=format&fit=crop",
+      "engine": "V12 6.3L Hybrid KERS",
+      "gearbox": "F1 Doppia Frizione 7m",
+      "power": "963 CV",
+      "weight": "1.255 kg",
+      "speed": "350 km/h",
+      "accel": "2,6 s",
+      "summary": "Piattaforma laboratorio riservata a test privati, eventi hospitality e sessioni di sviluppo telemetrico.",
+      "ratings": {
+        "Accelerazione": 99,
+        "Aerodinamica": 95,
+        "Frenata": 97,
+        "Velocità Max": 99
+      }
     }
   ],
+  "calendar": [
+    { "round": "R01", "date": "14-15 MAR", "circuit": "Autodromo Enzo e Dino Ferrari", "city": "Imola, IT", "format": "Sprint · 2×50 min", "status": "completed", "result": "P2" },
+    { "round": "R02", "date": "04-05 APR", "circuit": "Autodromo Internazionale del Mugello", "city": "Scarperia, IT", "format": "Endurance · 3 ore", "status": "completed", "result": "P1" },
+    { "round": "R03", "date": "18-19 APR", "circuit": "Autodromo Nazionale Monza", "city": "Monza, IT", "format": "Endurance · 300 km", "status": "next", "result": "PROSSIMA" },
+    { "round": "R04", "date": "23-24 MAG", "circuit": "Circuit de Spa-Francorchamps", "city": "Stavelot, BE", "format": "Endurance · 6 ore", "status": "upcoming", "result": "IN ARRIVO" },
+    { "round": "R05", "date": "27-28 GIU", "circuit": "Autodromo Vallelunga", "city": "Campagnano, IT", "format": "Sprint · Finale", "status": "upcoming", "result": "IN ARRIVO" }
+  ],
   "palmares": [
-    { "year": "2026", "title": "Campionato Italiano GT - Titolo Piloti", "event": "Vallelunga" },
-    { "year": "2025", "title": "Ferrari Challenge Europa - Trofeo Pirelli", "event": "Mugello" },
-    { "year": "2024", "title": "GT World Challenge Europe - Endurance Cup", "event": "Spa-Francorchamps" },
-    { "year": "2023", "title": "Campionato Italiano GT3 - Titolo Squadre", "event": "Monza" }
+    { "year": "2026", "result": "1° POSTO", "title": "Trofeo Primavera GT — Mugello", "event": "Endurance 3 Ore · Giro veloce in gara" },
+    { "year": "2025", "result": "CAMPIONI", "title": "Challenge Europa — Trofeo Pirelli", "event": "Classifica Team & 4 vittorie di tappa" },
+    { "year": "2024", "result": "PODIO", "title": "GT World Challenge Europe", "event": "Spa-Francorchamps · 2° di classe Endurance" },
+    { "year": "2023", "result": "CAMPIONI", "title": "Campionato Italiano Gran Turismo", "event": "Autodromo Nazionale Monza · Titolo Squadre" }
   ],
   "partners": [
-    { "name": "Pirelli", "image": "https://images.unsplash.com/photo-1558981806-ec537fae8c35?q=80&w=300&auto=format&fit=crop" },
-    { "name": "Brembo", "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=300&auto=format&fit=crop" },
-    { "name": "Sparco", "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?q=80&w=300&auto=format&fit=crop" },
-    { "name": "OMP Racing", "image": "https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=300&auto=format&fit=crop" },
-    { "name": "Michelin", "image": "https://images.unsplash.com/photo-1590479820713-576e514ba963?q=80&w=300&auto=format&fit=crop" }
+    { "name": "PIRELLI", "tier": "Official Tyre Partner" },
+    { "name": "BREMBO", "tier": "Braking Systems" },
+    { "name": "SPARCO", "tier": "Racewear & Safety" },
+    { "name": "DALLARA", "tier": "Aero Engineering" },
+    { "name": "OMP RACING", "tier": "Technical Gear" },
+    { "name": "SHELL V-POWER", "tier": "Fuel & Lubricants" },
+    { "name": "SABELT", "tier": "Harnesses & Seats" },
+    { "name": "MOTEC", "tier": "Telemetry Systems" }
   ],
   "contact": {
     "email": "info@fpcorse.team",
     "phone": "+39 059 123 4567",
-    "address": "Via dell'Autodromo 12, 41126 Modena (MO), Italia",
+    "address": "Area Tecnica Motor Valley · Modena (MO), Italia",
+    "availability": "Lun – Ven · 09:00 – 18:30 CET · Weekend di gara: supporto live",
     "social": {
-      "instagram": "https://instagram.com/fpcorse",
-      "facebook": "https://facebook.com/fpcorse",
-      "twitter": "https://twitter.com/fpcorse"
+      "instagram": "https://instagram.com",
+      "youtube": "https://youtube.com",
+      "linkedin": "https://linkedin.com"
     }
   }
 }
